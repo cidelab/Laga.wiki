@@ -1,0 +1,26 @@
+* [Home](https://github.com/cidelab/laga/wiki)
+* [GeneticAlgorithms](https://github.com/cidelab/laga/wiki/Genetic-Algorithms-(GAs))
+ * Genetic Operators
+    * [Codification](https://github.com/cidelab/laga/wiki/Codification)	 
+    * [OpNaturalSelection]
+    * [OpCrossover]
+    * [OpMutation]
+ * [Fitness](https://github.com/cidelab/laga/wiki/Fitness)
+ * laga
+    * [Overview](https://github.com/cidelab/laga/wiki/Overview)	 
+    * [Architecture]
+    * Classes
+        * [GenrChromosome]
+        * [GenrPopulation]
+        * [RankingSort]
+        * [NaturalSelection]
+        * [Crossover]
+        * [Mutation]
+        * [Replacement]
+    * Examples
+        * [ChromosomeExample]
+        * [PopulationExample]
+        * [PiscoSour]
+        * [TravellingSalesman]
+        * [TheCloserPoint]
+        * [PointsOnSurface]
