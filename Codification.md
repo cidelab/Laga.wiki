@@ -16,8 +16,6 @@ We are designing a robotic leg to run faster. We actually have the leg design. N
 <p align='justify'>
 The chromosome length is 5. Each value in the chromosome, represent a length and has a unique parameter in our design. If we change any of this values we are going to have a new design, ready to test. So after all we assume the design does not evolve, only dna does it.<br>
 </p>
-<br>
-<br>
 ![](http://www.designemergente.org/laga/legfamily2.jpg)
 <br>
 <p align='justify'>
