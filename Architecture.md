@@ -1,0 +1,2 @@
+### The laga architecture V 0.0.2: 
+![](http://www.designemergente.org/laga/UML_2.jpg)
