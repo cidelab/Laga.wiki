@@ -10,7 +10,7 @@
    * [Overview](https://github.com/cidelab/laga/wiki/Overview)	 
    * [Architecture](https://github.com/cidelab/laga/wiki/Architecture)
    * Classes
-       * [GenrChromosome]
+       * [GenrChromosome](https://github.com/cidelab/laga/wiki/GenrChromosome)
        * [GenrPopulation]
        * [RankingSort]
        * [NaturalSelection]
