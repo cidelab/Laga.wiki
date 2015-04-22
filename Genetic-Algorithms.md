@@ -2,7 +2,7 @@
 <p align="justify">
 Genetic Algorithms Were invited by John Holland in the 60s and were developed by him, students and colleges of the Michigan University between 1960 and 1970. Holland was the first to propose the crossover and other genetic combinatorial operators. The aim of Holland, was to use the GAs as a formal study of the adaptation and evolution mechanism and how can be exported to computational systems. 
 <br/>
-The Hollands Book was published in 1975, under the name "_Adaptation in Natural and Artificial Systems_". Holland expose the GAs in detail, using the natural selection, crossover and offspring random mutation. Also Holland was the first to set the _Evolutionary Computation_ under a strong theory base. Holland also expose the schema theory, which is the base of almost all works in Genetic Algorithms. 
+The Hollands Book was published in 1975, under the name <i>"Adaptation in Natural and Artificial Systems"</i>. Holland expose the GAs in detail, using the natural selection, crossover and offspring random mutation. Also Holland was the first to set the Evolutionary Computation under a strong theory base. Holland also expose the schema theory, which is the base of almost all works in Genetic Algorithms. 
 <br/>
 All of these works sets the base of the Evolutionary Computation. In the 80s GAs were applied in many areas, from math games to engineering. At the beginning the applications were very theoretical, but later they were applied to other fields like: Business Prediction, Microchips Design, bio chemistry and molecular biology, time table design in airports, fabrication and production. just to name a few.
 </p>
