@@ -3,7 +3,7 @@
  * Genetic Operators
     * [Codification](https://github.com/cidelab/laga/wiki/Codification)	 
     * [NaturalSelection](https://github.com/cidelab/laga/wiki/NaturalSelection)
-    * [Crossover](https://github.com/carlosdelab/laga/wiki/Crossover)
+    * [Crossover](https://github.com/cidelab/laga/wiki/Crossover)
     * [Mutation](https://github.com/carlosdelab/laga/wiki/Mutation)
  * [Fitness](https://github.com/carlosdelab/laga/wiki/Fitness)
 * laga
