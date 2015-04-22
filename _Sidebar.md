@@ -8,7 +8,7 @@
  * [Fitness](https://github.com/cidelab/laga/wiki/Fitness)
 * laga
    * [Overview](https://github.com/cidelab/laga/wiki/Overview)	 
-   * [Architecture](https://github.com/carlosdelab/laga/wiki/Architecture)
+   * [Architecture](https://github.com/cidelab/laga/wiki/Architecture)
    * Classes
        * [GenrChromosome]
        * [GenrPopulation]
