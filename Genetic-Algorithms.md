@@ -29,3 +29,9 @@ Mostly all living organism are diploids, which means that have two pair of allel
 <br/>
 Mostly all living organism have many chromosomes in each cell. All together chromosome are called genome. The genotype is the set of genes of a living organism, but is not the final shape of the organism. the phenotype is the genotype expression under the influence of the environment and this is the final shape of the organism. Nevertheless, the phenotype is not only the visible part of the organism, for example some personality traits or the production of enzymes. Other interesting thing is that not all the genes are expressed in the phenotype.
 <br/>
+
+<ol>
+   <li>Coffee</li>
+  <li>Tea</li>
+   <li>Milk</li>
+</ol>
