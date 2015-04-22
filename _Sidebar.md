@@ -11,7 +11,7 @@
    * [Architecture](https://github.com/cidelab/laga/wiki/Architecture)
    * Classes
        * [GenrChromosome](https://github.com/cidelab/laga/wiki/GenrChromosome)
-       * [GenrPopulation]
+       * [GenrPopulation](https://github.com/cidelab/laga/wiki/GenrPopulation)
        * [RankingSort]
        * [NaturalSelection]
        * [Crossover]
