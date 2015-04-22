@@ -12,7 +12,7 @@
    * Classes
        * [GenrChromosome](https://github.com/cidelab/laga/wiki/GenrChromosome)
        * [GenrPopulation](https://github.com/cidelab/laga/wiki/GenrPopulation)
-       * [RankingSort]
+       * [RankingSort](https://github.com/cidelab/laga/wiki/RankingSort)
        * [NaturalSelection]
        * [Crossover]
        * [Mutation]
