@@ -1,8 +1,8 @@
 * [Home](https://github.com/cidelab/laga/wiki/Home)
 * [GeneticAlgorithms](https://github.com/cidelab/laga/wiki/Genetic-Algorithms)
  * Genetic Operators
-    * [Codification](https://github.com/carlosdelab/laga/wiki/Codification)	 
-    * [NaturalSelection](https://github.com/carlosdelab/laga/wiki/NaturalSelection)
+    * [Codification](https://github.com/cidelab/laga/wiki/Codification)	 
+    * [NaturalSelection](https://github.com/cidelab/laga/wiki/NaturalSelection)
     * [Crossover](https://github.com/carlosdelab/laga/wiki/Crossover)
     * [Mutation](https://github.com/carlosdelab/laga/wiki/Mutation)
  * [Fitness](https://github.com/carlosdelab/laga/wiki/Fitness)
