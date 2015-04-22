@@ -6,7 +6,7 @@
     * [Crossover](https://github.com/cidelab/laga/wiki/Crossover)
     * [Mutation](https://github.com/cidelab/laga/wiki/Mutation)
  * [Fitness](https://github.com/cidelab/laga/wiki/Fitness)
-* laga
+* [laga](https://github.com/cidelab/laga)
    * [Overview](https://github.com/cidelab/laga/wiki/Overview)	 
    * [Architecture](https://github.com/cidelab/laga/wiki/Architecture)
    * Classes
