@@ -1,4 +1,3 @@
-#laga
 <p align="justify">
 laga is an all purpose library to create and design Genetic Algorithms (GAs). Originally laga is my Ph.D. thesis conclusion, where I developed a series of GAs as a search and optimize tool for Architecture. At the beginning laga was written in different platforms. Some part in Rhinoscript, some part in C#.NET and GCScript. After my final Ph.D. presentation I decide to put all the algorithms in one strong and solid platform. I chose Java with the idea to create a flexible Genetic Algorithm library to use in different platforms, such as CAD software, Rhino, GC, GH, Blender, Excel, Processing, etc. (currently I am working in this feature).
 <br/>
