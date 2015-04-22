@@ -14,6 +14,6 @@
        * [GenrPopulation](https://github.com/cidelab/laga/wiki/GenrPopulation)
        * [RankingSort](https://github.com/cidelab/laga/wiki/RankingSort)
        * [NaturalSelection](https://github.com/cidelab/laga/wiki/GenrNaturalSelection)
-       * [Crossover]
+       * [Crossover](https://github.com/cidelab/laga/wiki/GenrCrossover)
        * [Mutation]
        * [Replacement]
