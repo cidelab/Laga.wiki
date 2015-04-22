@@ -1,4 +1,4 @@
-* [Home](https://github.com/cidelab/laga/wiki/laga)
+* [Home](https://github.com/cidelab/laga/wiki/Home)
 * [GeneticAlgorithms](https://github.com/cidelab/laga/wiki/Genetic-Algorithms)
  * Genetic Operators
     * [Codification](https://github.com/carlosdelab/laga/wiki/Codification)	 
