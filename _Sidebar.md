@@ -13,14 +13,7 @@
        * [GenrChromosome](https://github.com/cidelab/laga/wiki/GenrChromosome)
        * [GenrPopulation](https://github.com/cidelab/laga/wiki/GenrPopulation)
        * [RankingSort](https://github.com/cidelab/laga/wiki/RankingSort)
-       * [NaturalSelection]
+       * [NaturalSelection](https://github.com/cidelab/laga/wiki/GenrNaturalSelection)
        * [Crossover]
        * [Mutation]
        * [Replacement]
-   * Examples
-       * [ChromosomeExample]
-       * [PopulationExample]
-       * [PiscoSour]
-       * [TravellingSalesman]
-       * [TheCloserPoint]
-       * [PointsOnSurface]
