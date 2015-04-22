@@ -1,5 +1,5 @@
 * [Home](https://github.com/carlosdelab/laga/wiki)
-* [GeneticAlgorithms](https://github.com/carlosdelab/laga/wiki/Genetic-Algorithms-(GAs))
+* [GeneticAlgorithms](https://github.com/cidelab/laga/wiki/Genetic-Algorithms)
  * Genetic Operators
     * [Codification](https://github.com/carlosdelab/laga/wiki/Codification)	 
     * [NaturalSelection](https://github.com/carlosdelab/laga/wiki/NaturalSelection)
