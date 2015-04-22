@@ -7,7 +7,7 @@
     * [Mutation](https://github.com/cidelab/laga/wiki/Mutation)
  * [Fitness](https://github.com/cidelab/laga/wiki/Fitness)
 * laga
-   * [Overview](https://github.com/carlosdelab/laga/wiki/Overview)	 
+   * [Overview](https://github.com/cidelab/laga/wiki/Overview)	 
    * [Architecture](https://github.com/carlosdelab/laga/wiki/Architecture)
    * Classes
        * [GenrChromosome]
