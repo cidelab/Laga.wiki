@@ -14,10 +14,12 @@ A Genetic Algorithm is an heuristic search method based in the Darwin Natural Se
 <br/>
 ### Biological Bases 
 The GAs are based in the natural selection.
-1. The individuals in a population compete all the time for resources. The individuals with more success to get the resources, have more chance to crossover and have offspring.
-2. The weak individuals has less chance to have offspring.
-3. Thus the strong individuals genes are copied more times in the future generations than a weak individual.
-The offspring is not a sharp copy from their mother and father, because incorporate mutations when DNA is copied.
+<ol>
+   <li>The individuals in a population compete all the time for resources. The individuals with more success to get the resources, have more chance to crossover and have offspring.</li>
+  <li>The weak individuals has less chance to have offspring.</li>
+   <li>Thus the strong individuals genes are copied more times in the future generations than a weak individual.
+The offspring is not a sharp copy from their mother and father, because incorporate mutations when DNA is copied.</li>
+</ol>
 <br/>
 ### Biological Bases 
 ![](http://www.designemergente.org/laga/GAs3.jpg)
@@ -30,8 +32,3 @@ Mostly all living organism are diploids, which means that have two pair of allel
 Mostly all living organism have many chromosomes in each cell. All together chromosome are called genome. The genotype is the set of genes of a living organism, but is not the final shape of the organism. the phenotype is the genotype expression under the influence of the environment and this is the final shape of the organism. Nevertheless, the phenotype is not only the visible part of the organism, for example some personality traits or the production of enzymes. Other interesting thing is that not all the genes are expressed in the phenotype.
 <br/>
 
-<ol>
-   <li>Coffee</li>
-  <li>Tea</li>
-   <li>Milk</li>
-</ol>
