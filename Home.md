@@ -1,4 +1,4 @@
-![](http://www.designemergente.org/laga/Biglogo.png)
+![](http://www.designemergente.org/laga/logoLarge.png)
 #laga
 laga is an all purpose library to create and design Genetic Algorithms (GAs). Originally, laga was my Ph.D. thesis conclusion, where I developed a series of GAs as a search and optimize tool for Architecture. At the beginning laga was written in different platforms. Some part in Rhinoscript, some part in C#.NET and GCScript. After the PhD presentation, I decided to re-write all the algorithms in one strong and solid platform. I chose Java language to create a flexible library to use in different platforms. Currently laga works as plugin for processing.
 <br/>
