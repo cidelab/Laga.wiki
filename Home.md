@@ -8,7 +8,7 @@ The structure of a generic GA works like this:
  
 | First Header  | Second Header |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| Creates a random population  | Use the class GenrChromosome.cs and or GenrPopulation.cs. But it will depend on your objective.  |
 | Content Cell  | Content Cell  |
 
 Step 1
