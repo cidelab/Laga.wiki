@@ -6,9 +6,9 @@ Genetic Algorithms
 This section provides all the necessary tools to design and create Genetic Algorithms. The structure is very simple to use. Call the reference using Laga.GeneticAlgorithm;
 The structure of a generic GA works like this:
  
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Creates a random population  | Use the class GenrChromosome.cs and or GenrPopulation.cs. But it will depend on your objective.  |
+| step  | operation | Laga  |
+| ------------- | ------------- | ------------- |
+| 1 | Creates a random population | Use the class GenrChromosome.cs and or GenrPopulation.cs. But it will depend on your objective. |
 | Content Cell  | Content Cell  |
 
 Step 1
