@@ -1,15 +1,29 @@
 ![](http://www.designemergente.org/laga/logoLarge.png)
-#laga
-laga is an all purpose library to create and design Genetic Algorithms (GAs). Originally, laga was my Ph.D. thesis conclusion, where I developed a series of GAs as a search and optimize tool for Architecture. At the beginning laga was written in different platforms. Some part in Rhinoscript, some part in C#.NET and GCScript. After the PhD presentation, I decided to re-write all the algorithms in one strong and solid platform. I chose Java language to create a flexible library to use in different platforms. Currently laga works as plugin for processing.
-<br/>
-The name comes from _Librería de Algoritmos Geneticos para Arquitectura_. At the beginning the library was thought for architects, thus was designed very simple to use. Nevertheless is possible to apply laga to any type of problem. In order to use it you have to initialize each class from the GenrChromosome(); (if is necessary) to Replacement();. Per each class choose the best method to fit your problem. You can combine them, or even use both different methods at the same time. 
-<br/>
-In this web page you will find the latest current version of *laga* as well as examples, library documentation plus an Introduction of GAs. Also you can find the code to collaborate.
-<br/>
-If you are interested in laga or need to use it for some project or even if you plan to make a workshop about GAs and architecture, do not hesitate to contact me.
 
-#### The current laga architecture is:
-![](http://www.designemergente.org/laga/UML_2.jpg)
-<br/><br/>
-#### Old architecture: 
-![](http://www.designemergente.org/laga/Page_39.jpg)
+Laga name comes from “Librería de Algoritmos Genéticos para Arquitectura”.  The concept evolved but the name remains the same. The framework is designed for easy to use. Nevertheless you will need some programming knowledge to used efficiently and overall understand the concept of genetic algorithms. I’m open to discuss how the structure work and how could be improved. The framework currently have 3 main topics. Genetic Algorithms, Graphics and Interoperability.
+ 
+Genetic Algorithms
+This section provides all the necessary tools to design and create Genetic Algorithms. The structure is very simple to use. Call the reference using Laga.GeneticAlgorithm;
+The structure of a generic GA works like this:
+ 
+Step 1
+Creates a random population 
+Use the class GenrChromosome.cs and or GenrPopulation.cs. But it will depend of your objective.
+Step 2
+evaluate
+Is up to you, it will depends of your problem
+Step 3
+select the individuals with the highest evaluation
+Use the class NaturalSelection.cs
+Step 4
+crossover the selected individuals to produce inheritance
+Use the class Crossover.cs
+Step 5
+mutate the inheritance
+Use the class Mutation.cs
+Step 6
+replace the original population
+Use the class Replacement.cs or develop your own method.
+Step 2
+evaluate again.
+Back to step 2 until stop.
