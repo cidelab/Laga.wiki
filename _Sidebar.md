@@ -4,10 +4,6 @@
 4. [Graphics](https://github.com/cidelab/Laga/wiki/Graphics)
 5. [IO](https://github.com/cidelab/Laga/wiki/IO)
 
-There are many ways to contribute.
-  -Use the framework
-  -Review the code
-  -Contribute with examples and documentation
-  -Help improve this wiki.
+There are many ways to contribute: Use the framework, Review the code, Contribute with examples and documentation, Help improve this wiki.
 
 
