@@ -15,3 +15,12 @@ The structure of a generic GA works like this:
 | 5 | mutate the inheritance | Use the class Mutation.cs |
 | 6 | replace the original population | Use the class Replacement.cs or develop your own method. |
 | 2 | evaluate again. | Back to step 2 until stop. |
+
+## Graphics
+This section provides tools to display information related to your GA and is based in WPF, so is good to have a basic knowledge of XAML. This section grows in parallel as the GA library is developed, because is used to test the algorithm outcomes.
+ 
+In Visual Studio, first, creates a WPF project and add Laga framework to references. Call the reference using Laga.Graphics;. In XAML designer add a Textbox to write on it.
+
+| VS tool  | XAML | Laga  |
+| ------------- | ------------- | ------------- |
+| TextBlock | design the appearance and location | Use the class notebook to write on it. | 
