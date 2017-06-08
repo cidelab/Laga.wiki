@@ -1,1 +1,1 @@
-* [LagaFramework](https://github.com/cidelab/laga/wiki/Home)
+1. [LagaFramework](https://github.com/cidelab/laga/wiki/Home)
