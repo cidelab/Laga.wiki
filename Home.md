@@ -19,14 +19,14 @@ The structure of a generic GA works like this:
 ## Graphics
 This section provides tools to display information related to your GA and is based in WPF, so is good to have a basic knowledge of XAML. This section grows in parallel as the GA library is developed, because is used to test the algorithm outcomes.
  
-In Visual Studio, first, creates a WPF project and add Laga framework to references. Call the reference using Laga.Graphics;. In XAML designer add a Textbox to write on it.
+In Visual Studio, first, creates a WPF project and add Laga framework to references. Call the reference <b>using Laga.Graphics;</b>. In XAML designer add a Textbox to write on it.
 
 | VS tool  | XAML | Laga  |
 | ------------- | ------------- | ------------- |
 | TextBlock | design the appearance and location | Use the class notebook to write on it. | 
 
 ## IO
-This section provides a series of classes and methods to read and write Excel files. In a short term, a class to read and write text files will be added. Call the reference like this using Laga.IO; In order to use the Excel classes you will need Excel installed.
+This section provides a series of classes and methods to read and write Excel files. In a short term, a class to read and write text files will be added. Call the reference like this <b>using Laga.IO;</b>. In order to use the Excel classes, you will need Excel installed.
  
 The IO Excel provides basically two classes. Each class provides methods to open, write/read and close the excel application. 
  
