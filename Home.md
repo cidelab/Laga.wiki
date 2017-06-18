@@ -26,7 +26,7 @@ In Visual Studio, first, creates a WPF project and add Laga framework to referen
 | TextBlock | design the appearance and location | Use the class notebook to write on it. | 
 
 ## IO
-This section provides a series of classes and methods to read and write Excel files. In a short term, a class to read and write text files will be added. Call the reference like this <b>using Laga.IO;</b>. In order to use the Excel classes, you will need Excel installed.
+This section provides a series of classes and methods to read and write Excel files. Call the reference like this <b>using Laga.IO;</b>. In order to use the Excel classes, you will need Excel installed.
  
 The IO Excel provides basically two classes. Each class provides methods to open, write/read and close the excel application. 
  
